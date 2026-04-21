@@ -10,5 +10,5 @@ if not exist "venv" (
 
 echo [*] Đang kích hoạt môi trường và khởi động Model...
 call venv\Scripts\activate
-python inference.py
+python inference_module2.py
 pause
